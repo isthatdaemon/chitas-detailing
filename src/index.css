@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Noto Sans Georgian', 'Inter', system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: 'Oswald', 'Noto Sans Georgian', sans-serif;
+  letter-spacing: -0.025em;
+}

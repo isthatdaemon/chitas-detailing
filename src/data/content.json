@@ -1,0 +1,573 @@
+{
+  "brand": {
+    "name": "Chita's Detailing",
+    "phoneDisplay": "514 44 33 77",
+    "phoneIntl": "+995514443377",
+    "whatsappUrl": "https://wa.me/995514443377",
+    "messengerUrl": "https://m.me/CHITASDETAILING",
+    "facebookUrl": "https://www.facebook.com/CHITASDETAILING/",
+    "email": "info@chitasdetailing.ge",
+    "googleMapsUrl": "https://www.google.com/maps/place/Chita's+Detailing/@41.7967766,44.7647508,18z/data=!4m6!3m5!1s0x40446f00086b9729:0x860950d83b135ef2!8m2!3d41.7963729!4d44.7671523!16s%2Fg%2F11wnntnd8g?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=fd3aa7d2-b7be-4fff-a282-e8c62092b78f",
+    "googleMapsEmbedUrl": "https://maps.google.com/maps?q=41.7963729,44.7671523&z=18&output=embed"
+  },
+  "ceramicTiers": {
+    "ka": [
+      {
+        "id": "1y",
+        "label": "1 წლიანი",
+        "price": "500₾-დან",
+        "detail": "12 თვიანი ჰიდროფობიური დაცვა"
+      },
+      {
+        "id": "3y",
+        "label": "3 წლიანი",
+        "price": "1500₾-დან",
+        "detail": "36 თვიანი მრავალშრიანი 9H დაცვა"
+      },
+      {
+        "id": "5y",
+        "label": "5 წლიანი",
+        "price": "2300₾-დან",
+        "detail": "60 თვიანი მაქსიმალური პრემიუმ დაცვა"
+      }
+    ],
+    "en": [
+      {
+        "id": "1y",
+        "label": "1 Year",
+        "price": "From 500₾",
+        "detail": "12-month hydrophobic protection"
+      },
+      {
+        "id": "3y",
+        "label": "3 Years",
+        "price": "From 1500₾",
+        "detail": "36-month multi-layer 9H protection"
+      },
+      {
+        "id": "5y",
+        "label": "5 Years",
+        "price": "From 2300₾",
+        "detail": "60-month maximum premium protection"
+      }
+    ]
+  },
+  "locales": {
+    "ka": {
+      "nav": {
+        "home": "მთავარი",
+        "about": "ჩვენ შესახებ",
+        "services": "სერვისები",
+        "packages": "პაკეტები",
+        "map": "რუკა",
+        "book": "კონტაქტი",
+        "works": "ნამუშევრები",
+        "mapFull": "რუკა და მისამართი",
+        "bookVisit": "დაგვიკავშირდი"
+      },
+      "locationShort": "ექვთიმე ხელაძის 1, თბილისი",
+      "address": "თბილისი, ექვთიმე ხელაძის 1, დიდი დიღომი",
+      "hours": "ყოველდღე: 10:00 – 19:00",
+      "hero": {
+        "badge": "№1 სტუდია",
+        "tagline": "თბილისის პრემიუმ ავტომობილების დეტეილინგ სერვისი",
+        "cardTitle": "ჩვენი მომხმარებლები ჩვენი მთავარი პრიორიტეტია",
+        "learnMore": "გაიგე მეტი",
+        "quote": "„პრემიუმ მასალები, იდეალური სისუფთავე და შედეგი, რომელიც ყოველთვის აჭარბებს მოლოდინს.“",
+        "initials": [
+          "გბ",
+          "ნკ",
+          "ლმ"
+        ]
+      },
+      "showcase": {
+        "title": "პროფესიონალური დეტეილინგი: პრემიუმ ბრენდებიდან ყოველდღიურ ავტომობილებამდე",
+        "bookCta": "დაჯავშნა",
+        "cards": [
+          {
+            "id": "ceramic",
+            "tag": "კერამიკა",
+            "title": "კერამიკული საფარი",
+            "price": "500₾-დან",
+            "imageKey": "cardBlueBmw"
+          },
+          {
+            "id": "polish",
+            "tag": "პოლირება",
+            "title": "პოლირება",
+            "price": "700₾-დან",
+            "imageKey": "cardRedCar"
+          },
+          {
+            "id": "interior",
+            "tag": "ქიმწმენდა",
+            "title": "ქიმწმენდა",
+            "price": "300₾-დან",
+            "imageKey": "cardTealAmg"
+          },
+          {
+            "id": "wheels",
+            "tag": "დისკები",
+            "title": "დისკების აღდგენა",
+            "price": "120₾-დან",
+            "imageKey": "cardOrangeWheel"
+          }
+        ]
+      },
+      "about": {
+        "title": "პროფესიონალური რეცხვა და ღრმა წმენდა",
+        "desc": "ჩვენი გუნდი იყენებს მხოლოდ სერტიფიცირებულ გერმანულ და შვეიცარიულ ავტოკოსმეტიკას, რომელიც იცავს ლაქს, ანიჭებს სარკისებრ ბზინვარებას და უსაფრთხოა როგორც სალონისთვის, ისე გარემოსთვის.",
+        "checklist": [
+          "ეკოლოგიური და უსაფრთხო ქიმია",
+          "ორფაზიანი უკონტაქტო რეცხვა",
+          "ლაქის სარკისებრი ბზინვარება",
+          "სრული დაცვა ულტრაიისფერი სხივებისგან"
+        ],
+        "clientsTitle": "450+ კმაყოფილი კლიენტი",
+        "clientsSub": "რეკომენდებული სტუდია თბილისში",
+        "initials": [
+          "და",
+          "თო",
+          "სო"
+        ]
+      },
+      "services": {
+        "title": "სერვისები, რომლებსაც გთავაზობთ",
+        "subtitle": "აირჩიე სერვისი დეტალებისა და ფასების სანახავად — სალონის ქიმწმენდიდან მრავალწლიან კერამიკულ საფარამდე.",
+        "bookBtn": "დაჯავშნა",
+        "items": [
+          {
+            "id": "interior",
+            "title": "ქიმწმენდა",
+            "description": "სალონისა და სავარძლების ღრმა წმენდა ორთქლითა და ანტიბაქტერიული ხსნარებით. იწმინდება ჭერი, ხალიჩები, პლასტმასი და ტყავის ელემენტები.",
+            "duration": "4–6 საათი",
+            "price": "300₾-დან",
+            "imageKey": "servicesTopDown"
+          },
+          {
+            "id": "polish",
+            "title": "პოლირება",
+            "description": "საღებავის გაცოცხლება და წვრილი ნაკაწრების მოშორება მრავალსაფეხურიანი აბრაზიული პოლირებითა და სარკისებრი ფინიშით.",
+            "duration": "1 დღე",
+            "price": "700₾-დან",
+            "imageKey": "cardRedCar"
+          },
+          {
+            "id": "ceramic-coat",
+            "title": "კერამიკული საფარი",
+            "description": "აირჩიეთ დაცვის ვადა: 1 წლიანი (500₾-დან), 3 წლიანი (1500₾-დან) ან 5 წლიანი (2300₾-დან). ჰიდროფობიური ეფექტი, სიღრმისეული ბზინვარება და ულტრაიისფერი დაცვა.",
+            "duration": "1–2 დღე",
+            "price": "500₾-დან",
+            "imageKey": "cardBlueBmw"
+          },
+          {
+            "id": "express",
+            "title": "ექსპრეს გარე რეცხვა",
+            "description": "უკონტაქტო და ორფაზიანი უსაფრთხო რეცხვა pH-ნეიტრალური ქაფით, დისკების გაწმენდითა და მიკროფიბრით გაშრობით.",
+            "duration": "35 წუთი",
+            "price": "45₾",
+            "imageKey": "featureWash"
+          },
+          {
+            "id": "lights",
+            "title": "ფარების და შუშების დაცვა",
+            "description": "გაყვითლებული ფარების აღდგენა-ლაქირება და შუშებზე „ანტიწვიმა“ ნანო-საფარის დატანა ღამითა და წვიმაში იდეალური ხილვადობისთვის.",
+            "duration": "1.5 საათი",
+            "price": "95₾",
+            "imageKey": "cardTealAmg"
+          }
+        ]
+      },
+      "stats": [
+        {
+          "value": "12,025",
+          "label": "გარეცხილი ავტომობილი"
+        },
+        {
+          "value": "1,050+",
+          "label": "კერამიკული დაცვა"
+        },
+        {
+          "value": "10,000+",
+          "label": "კმაყოფილი მძღოლი"
+        }
+      ],
+      "packages": {
+        "eyebrow": "გამჭვირვალე ტარიფები",
+        "title": "აირჩიე შენი პაკეტი",
+        "chooseBtn": "პაკეტის არჩევა",
+        "popularBadge": "პოპულარული",
+        "items": [
+          {
+            "id": "interior",
+            "name": "ქიმწმენდა",
+            "price": "300₾-დან",
+            "subtitle": "სალონისა და სავარძლების ღრმა წმენდა",
+            "highlighted": false,
+            "isCeramic": false,
+            "features": [
+              "სავარძლებისა და ნაჭრის ღრმა წმენდა",
+              "ჭერის, ხალიჩებისა და კარების დამუშავება",
+              "ტყავის სავარძლების კონდიცირება",
+              "ანტიბაქტერიული ორთქლით დეზინფექცია"
+            ]
+          },
+          {
+            "id": "ceramic",
+            "name": "კერამიკული საფარი",
+            "subtitle": "აირჩიეთ დაცვის ვადა",
+            "highlighted": true,
+            "isCeramic": true,
+            "features": [
+              "ძარის საგულდაგულო მომზადება და დეკონტამინაცია",
+              "ღრმა ჰიდროფობიური და წყალგამძლე ეფექტი",
+              "დაცვა ულტრაიისფერი სხივებისა და ქიმიისგან",
+              "გაძლიერებული სარკისებრი ბზინვარება"
+            ]
+          },
+          {
+            "id": "polish",
+            "name": "პოლირება",
+            "price": "700₾-დან",
+            "subtitle": "საღებავის გაცოცხლება და წვრილი ნაკაწრების მოშორება",
+            "highlighted": false,
+            "isCeramic": false,
+            "features": [
+              "საღებავის სისქის დიაგნოსტიკა",
+              "მრავალეტაპიანი აბრაზიული პოლირება",
+              "ობობის ქსელის და წვრილი ნაკაწრების მოშორება",
+              "დამცავი ფინიშის დატანა ბზინვარებისთვის"
+            ]
+          }
+        ]
+      },
+      "location": {
+        "eyebrow": "ჩვენი ლოკაცია",
+        "title": "სად ვართ განთავსებული",
+        "studioName": "Chita's Detailing სტუდია",
+        "parking": "უფასო პარკინგი კლიენტებისთვის",
+        "copyBtn": "მისამართის კოპირება",
+        "copiedBtn": "მისამართი დაკოპირებულია",
+        "openMapsBtn": "გახსნა Google Maps-ში"
+      },
+      "reviews": {
+        "eyebrow": "რეალური შეფასებები",
+        "title": "ჩვენი კმაყოფილი კლიენტები",
+        "items": [
+          {
+            "id": "rev1",
+            "name": "გიორგი ბერიძე",
+            "car": "BMW M4",
+            "initials": "გბ",
+            "color": "bg-neutral-800",
+            "text": "„Chita’s Detailing-ში კერამიკა გავაკეთე და მანქანა ქარხნიდან ახალგამოყვანილს ჰგავს. დეტალებისადმი ყურადღება საოცარია!“",
+            "highlighted": false
+          },
+          {
+            "id": "rev2",
+            "name": "ნინო კაპანაძე",
+            "car": "Mercedes GLC",
+            "initials": "ნკ",
+            "color": "bg-[#FF3B00]",
+            "text": "„სალონის ქიმწმენდამ ყველა ლაქა და უსიამოვნო სუნი სრულად გააქრო. სწრაფად, სუფთად და ძალიან მეგობრულად მომემსახურნენ.“",
+            "highlighted": true
+          },
+          {
+            "id": "rev3",
+            "name": "ლევან მაისურაძე",
+            "car": "Porsche Macan",
+            "initials": "ლმ",
+            "color": "bg-blue-700",
+            "text": "„თბილისში საუკეთესო პოლირებაა. ობობის ქსელის ნაკაწრები მთლიანად გაქრა და ფერი ისევ ღრმად ბზინავს.“",
+            "highlighted": false
+          }
+        ]
+      },
+      "footer": {
+        "desc": "ავტომობილების პროფესიონალური დეტეილინგი, კერამიკული საფარი და ქიმწმენდა თბილისში, დიდ დიღომში.",
+        "colNav": "ნავიგაცია",
+        "colServices": "სერვისები",
+        "colContact": "კონტაქტი",
+        "serviceLinks": [
+          "ქიმწმენდა (300₾-დან)",
+          "პოლირება (700₾-დან)",
+          "კერამიკული საფარი (500₾-დან)",
+          "დისკების და ფარების აღდგენა"
+        ],
+        "rights": "© 2026 Chita's Detailing. ყველა უფლება დაცულია.",
+        "switchLang": "Switch to English"
+      },
+      "contact": {
+        "title": "დაგვიკავშირდით",
+        "subtitle": "აირჩიეთ სასურველი საკონტაქტო არხი — ვპასუხობთ სწრაფად.",
+        "selectedLabel": "არჩეული სერვისი",
+        "callBtn": "დარეკვა: 514 44 33 77",
+        "whatsappBtn": "WhatsApp-ით დაკავშირება",
+        "messengerBtn": "Messenger-ში მოწერა",
+        "facebookBtn": "Facebook გვერდი"
+      },
+      "seo": {
+        "title": "Chita's Detailing — ავტომობილების დეტეილინგი თბილისში",
+        "description": "პროფესიონალური ქიმწმენდა (300₾-დან), პოლირება (700₾-დან) და კერამიკული საფარი (500₾-დან) თბილისში, დიდ დიღომში. ექვთიმე ხელაძის 1 • 514 44 33 77."
+      }
+    },
+    "en": {
+      "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "services": "Services",
+        "packages": "Packages",
+        "map": "Map",
+        "book": "Contact",
+        "works": "Showcase",
+        "mapFull": "Map & Location",
+        "bookVisit": "Contact Us"
+      },
+      "locationShort": "Ekvtime Kheladze st. 1, Tbilisi",
+      "address": "Tbilisi, Ekvtime Kheladze st. 1, Didi Dighomi",
+      "hours": "Daily: 10:00 – 19:00",
+      "hero": {
+        "badge": "#1 Studio",
+        "tagline": "Tbilisi's Premier Car Detailing Studio",
+        "cardTitle": "Our customers are the most important part of our business",
+        "learnMore": "Learn More",
+        "quote": "“Premium products, spotless results, and attention to detail that exceeds expectations every time.”",
+        "initials": [
+          "GB",
+          "NK",
+          "LM"
+        ]
+      },
+      "showcase": {
+        "title": "Expert Car Detailing: From Luxury Brands To Your Everyday Ride",
+        "bookCta": "Book Now",
+        "cards": [
+          {
+            "id": "ceramic",
+            "tag": "Ceramic",
+            "title": "Ceramic Coating",
+            "price": "From 500₾",
+            "imageKey": "cardBlueBmw"
+          },
+          {
+            "id": "polish",
+            "tag": "Polishing",
+            "title": "Paint Polishing",
+            "price": "From 700₾",
+            "imageKey": "cardRedCar"
+          },
+          {
+            "id": "interior",
+            "tag": "Interior",
+            "title": "Deep Cleaning",
+            "price": "From 300₾",
+            "imageKey": "cardTealAmg"
+          },
+          {
+            "id": "wheels",
+            "tag": "Wheels",
+            "title": "Wheel Restoration",
+            "price": "From 120₾",
+            "imageKey": "cardOrangeWheel"
+          }
+        ]
+      },
+      "about": {
+        "title": "Professional Washing and Deep Cleaning",
+        "desc": "Our team uses only certified German and Swiss auto-care products that protect your clear coat, deliver a mirror-like gloss, and remain completely safe for your interior and the environment.",
+        "checklist": [
+          "Eco-friendly & paint-safe chemistry",
+          "Two-phase touchless safe wash",
+          "Mirror-like clear coat gloss",
+          "Full UV and weather protection"
+        ],
+        "clientsTitle": "450+ Happy Clients",
+        "clientsSub": "Recommended studio in Tbilisi",
+        "initials": [
+          "DA",
+          "TO",
+          "SO"
+        ]
+      },
+      "services": {
+        "title": "Services we provide",
+        "subtitle": "Choose a service to view details and pricing — from deep interior cleaning to multi-year ceramic coating.",
+        "bookBtn": "Book",
+        "items": [
+          {
+            "id": "interior",
+            "title": "Interior Deep Cleaning",
+            "description": "Deep cleaning of the cabin and seats using steam and antibacterial solutions. Covers headliner, carpets, plastics, and leather conditioning.",
+            "duration": "4–6 hours",
+            "price": "From 300₾",
+            "imageKey": "servicesTopDown"
+          },
+          {
+            "id": "polish",
+            "title": "Paint Polishing",
+            "description": "Paint revival and removal of fine scratches through multi-stage abrasive polishing for a deep, mirror-like finish.",
+            "duration": "1 day",
+            "price": "From 700₾",
+            "imageKey": "cardRedCar"
+          },
+          {
+            "id": "ceramic-coat",
+            "title": "Ceramic Coating",
+            "description": "Choose protection duration: 1 Year (From 500₾), 3 Years (From 1500₾), or 5 Years (From 2300₾). Hydrophobic effect, rich gloss, and UV shielding.",
+            "duration": "1–2 days",
+            "price": "From 500₾",
+            "imageKey": "cardBlueBmw"
+          },
+          {
+            "id": "express",
+            "title": "Express Exterior Wash",
+            "description": "Touchless two-phase wash with pH-neutral snow foam, wheel cleaning, and safe microfiber drying.",
+            "duration": "35 min",
+            "price": "45₾",
+            "imageKey": "featureWash"
+          },
+          {
+            "id": "lights",
+            "title": "Headlight & Glass Protection",
+            "description": "Restoration and sealing of oxidized headlights plus hydrophobic anti-rain glass coating for crystal-clear visibility.",
+            "duration": "1.5 hours",
+            "price": "95₾",
+            "imageKey": "cardTealAmg"
+          }
+        ]
+      },
+      "stats": [
+        {
+          "value": "12,025",
+          "label": "Cars Detailed"
+        },
+        {
+          "value": "1,050+",
+          "label": "Ceramic Coatings"
+        },
+        {
+          "value": "10,000+",
+          "label": "Happy Drivers"
+        }
+      ],
+      "packages": {
+        "eyebrow": "Transparent Pricing",
+        "title": "Choose your Package",
+        "chooseBtn": "Select Package",
+        "popularBadge": "Popular",
+        "items": [
+          {
+            "id": "interior",
+            "name": "Interior Cleaning",
+            "price": "From 300₾",
+            "subtitle": "Deep cleaning of the interior and seats",
+            "highlighted": false,
+            "isCeramic": false,
+            "features": [
+              "Deep cleaning of seats and upholstery",
+              "Headliner, carpets & door panel care",
+              "Leather seat conditioning",
+              "Antibacterial steam sanitization"
+            ]
+          },
+          {
+            "id": "ceramic",
+            "name": "Ceramic Coating",
+            "subtitle": "Choose protection duration",
+            "highlighted": true,
+            "isCeramic": true,
+            "features": [
+              "Thorough paint prep and decontamination",
+              "Deep hydrophobic water-beading effect",
+              "UV ray and harsh chemical resistance",
+              "Enhanced mirror-like paint gloss"
+            ]
+          },
+          {
+            "id": "polish",
+            "name": "Polishing",
+            "price": "From 700₾",
+            "subtitle": "Paint revival and removal of fine scratches",
+            "highlighted": false,
+            "isCeramic": false,
+            "features": [
+              "Paint thickness inspection & diagnostics",
+              "Multi-stage machine polishing",
+              "Swirl mark & fine scratch removal",
+              "Protective finishing glaze for gloss"
+            ]
+          }
+        ]
+      },
+      "location": {
+        "eyebrow": "Our Location",
+        "title": "Where to find us",
+        "studioName": "Chita's Detailing Studio",
+        "parking": "Free customer parking on-site",
+        "copyBtn": "Copy Address",
+        "copiedBtn": "Address Copied",
+        "openMapsBtn": "Open in Google Maps"
+      },
+      "reviews": {
+        "eyebrow": "Verified Reviews",
+        "title": "Our happy clients",
+        "items": [
+          {
+            "id": "rev1",
+            "name": "Giorgi Beridze",
+            "car": "BMW M4",
+            "initials": "GB",
+            "color": "bg-neutral-800",
+            "text": "“Got ceramic coating at Chita's Detailing and the car looks straight out of the showroom. Incredible attention to detail!”",
+            "highlighted": false
+          },
+          {
+            "id": "rev2",
+            "name": "Nino Kapanadze",
+            "car": "Mercedes GLC",
+            "initials": "NK",
+            "color": "bg-[#FF3B00]",
+            "text": "“Interior deep cleaning removed every stain and odor completely. Fast, spotless, and super friendly team.”",
+            "highlighted": true
+          },
+          {
+            "id": "rev3",
+            "name": "Levan Maisuradze",
+            "car": "Porsche Macan",
+            "initials": "LM",
+            "color": "bg-blue-700",
+            "text": "“Best polishing studio in Tbilisi. Swirl marks are completely gone and the paint has a deep wet shine again.”",
+            "highlighted": false
+          }
+        ]
+      },
+      "footer": {
+        "desc": "Professional car detailing, ceramic coating, and deep interior cleaning in Didi Dighomi, Tbilisi.",
+        "colNav": "Navigation",
+        "colServices": "Services",
+        "colContact": "Contact",
+        "serviceLinks": [
+          "Interior Cleaning (From 300₾)",
+          "Polishing (From 700₾)",
+          "Ceramic Coating (From 500₾)",
+          "Wheel & Headlight Care"
+        ],
+        "rights": "© 2026 Chita's Detailing. All rights reserved.",
+        "switchLang": "ქართულზე გადართვა"
+      },
+      "contact": {
+        "title": "Contact Us",
+        "subtitle": "Pick your preferred contact channel — we respond quickly.",
+        "selectedLabel": "Selected service",
+        "callBtn": "Call: 514 44 33 77",
+        "whatsappBtn": "Contact on WhatsApp",
+        "messengerBtn": "Message on Messenger",
+        "facebookBtn": "Facebook Page"
+      },
+      "seo": {
+        "title": "Chita's Detailing — Car Detailing Studio in Tbilisi",
+        "description": "Professional interior deep cleaning (from 300₾), paint polishing (from 700₾), and ceramic coating (from 500₾) in Didi Dighomi, Tbilisi. 1 Ekvtime Kheladze St • +995 514 44 33 77."
+      }
+    }
+  }
+}
